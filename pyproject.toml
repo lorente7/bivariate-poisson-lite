@@ -1,0 +1,43 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "bivariate-poisson-lite"
+version = "0.1.0"
+description = "Zero-dependency pure-Python library for bivariate Poisson modeling, probability grids, and empirical Bayes rate shrinkage."
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.10"
+authors = [
+    { name = "Diego Lorente" }
+]
+keywords = [
+    "bivariate-poisson",
+    "poisson",
+    "statistics",
+    "empirical-bayes",
+    "zero-dependency",
+    "probability",
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "Intended Audience :: Science/Research",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Scientific/Engineering :: Mathematics",
+    "Typing :: Typed",
+]
+dependencies = []
+
+[project.urls]
+Homepage = "https://github.com/lorente7/bivariate-poisson-lite"
+Repository = "https://github.com/lorente7/bivariate-poisson-lite"
+
+[tool.setuptools.packages.find]
+include = ["bivariate_poisson*"]
